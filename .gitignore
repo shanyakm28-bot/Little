@@ -1,4 +1,18 @@
+# Python
 venv/
-data/chat_history.json
+.venv/
 __pycache__/
 *.pyc
+.pytest_cache/
+
+# Little's personal data and downloads (never commit these)
+data/
+datal/
+models/
+*.log
+
+# Windows / editors
+*.lnk
+Thumbs.db
+desktop.ini
+.vscode/

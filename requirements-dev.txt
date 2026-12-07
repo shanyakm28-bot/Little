@@ -1,0 +1,6 @@
+pytest>=8
+SpeechRecognition>=3.10
+requests>=2.31
+audioop-lts; python_version >= "3.13"
+standard-aifc; python_version >= "3.13"
+standard-chunk; python_version >= "3.13"
